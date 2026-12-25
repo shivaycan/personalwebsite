@@ -30,11 +30,10 @@ The homepage credits and links to the artist. These are reference assets, not bu
 Add the `minimal` attribute to hide the control bar (as on Vaynotes). The gallery remains draggable and focusable: Left/Right pan, Home/End jump to the ends, and Space toggles automatic panning. Focus also pauses motion.
 
 
-The homepage strip contains 19 slices in four ordered groups:
+The homepage strip contains 14 slices in three ordered groups (the original cat panorama has been removed):
 
-1. Purr-fect Alignment — DUST (five slices), original reference above.
-2. The Neverending Story — ruaidhri, shared by soli (four artwork slices; the separate review card is omitted): https://x.com/solisolsoli/status/2134506581480136765
-3. Dragon Wednesday — DUST (five slices): https://x.com/Dustfinger2077/status/2135712948173910152
-4. Jingle Paws — DUST (five slices): https://x.com/Dustfinger2077/status/2136076250175185171
+1. The Neverending Story — ruaidhri, shared by soli (four artwork slices; the separate review card is omitted): https://x.com/solisolsoli/status/2134506581480136765
+2. Dragon Wednesday — DUST (five slices): https://x.com/Dustfinger2077/status/2135712948173910152
+3. Jingle Paws — DUST (five slices): https://x.com/Dustfinger2077/status/2136076250175185171
 
 All slices remain in original left-to-right order and scale proportionally to the shared strip height. Source links appear below the gallery. These additional reference assets have no reuse license established here.

@@ -18,3 +18,5 @@ Assets (all generated with built-in imagegen):
 - `assets/black-horse-majestic-airborne.png`: final suspended-gallop header pose, centered with space above the header line. Prompt: `assets/black-horse-majestic-airborne-prompt.txt`. The previous rearing pose is preserved as `assets/black-horse-surya-engraved-victory.png`.
 
 Reduced-motion preferences skip to the final pose. Starting a note ends the passage, and hidden tabs pause elapsed time. Resize observation keeps the canvas layers aligned. Removal cleans up events, observers, frames, and overlay. `data-phase` and `data-turn-frame` expose the current visible stage for optional integrations and visual checks. This is a frame-based website animation; the screen exit is the browser viewport boundary.
+
+While the horse sequence plays, the empty title prompt reads “अश्वमेध” in red. Completion, reduced-motion skip, loading failure, or removal restores the original note-title prompt; typed draft titles are never replaced.

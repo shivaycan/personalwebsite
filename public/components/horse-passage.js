@@ -5,6 +5,9 @@ class HorsePassage extends HTMLElement {
     this.setAttribute('role', 'img');
     this.setAttribute('aria-label', 'A small black paper-cut horse with a Surya sun engraved across its flank and belly races right to left through three windows, looks directly at the viewer and circles slowly in the middle window with swirling dust, then breaks out onto the page and exits at the left edge, then runs along the header at a measured pace and remains suspended in a majestic airborne gallop at the center.');
     this.panels = [...this.querySelectorAll('canvas')];
+    this.entryTitle = document.querySelector('#entryTitle');
+    this.intro = this.entryTitle.closest('.intro');
+    this.defaultPlaceholder = this.entryTitle.dataset.placeholder;
     this.header = document.querySelector('.header-horse');
     this.rest = this.header.querySelector('canvas');
     this.flight = document.createElement('canvas');
@@ -75,6 +78,8 @@ class HorsePassage extends HTMLElement {
     if (!this.ready) return;
     cancelAnimationFrame(this.frame);
     this.done = false;
+    this.entryTitle.dataset.placeholder = 'अश्वमेध';
+    this.intro.classList.add('horse-intro');
     this.dataset.phase = 'gallop';
     delete this.dataset.turnFrame;
     this.closest('figure').classList.add('horse-playing');
@@ -93,6 +98,8 @@ class HorsePassage extends HTMLElement {
   finish() {
     cancelAnimationFrame(this.frame);
     this.done = true;
+    this.entryTitle.dataset.placeholder = this.defaultPlaceholder;
+    this.intro.classList.remove('horse-intro');
     this.dataset.phase = 'rest';
     delete this.dataset.turnFrame;
     this.closest('figure').classList.remove('horse-playing');
@@ -194,6 +201,8 @@ class HorsePassage extends HTMLElement {
   }
   disconnectedCallback() {
     this.abort?.abort();this.observer?.disconnect();cancelAnimationFrame(this.frame);this.flight?.remove();
+    if (this.entryTitle) this.entryTitle.dataset.placeholder = this.defaultPlaceholder;
+    this.intro?.classList.remove('horse-intro');
   }
 }
 customElements.define('horse-passage', HorsePassage);
