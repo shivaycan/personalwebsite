@@ -1,0 +1,7 @@
+Edit only the Surya design. Preserve the exact black Marwari horse identity, charcoal-paper collage texture, all anatomy, silhouette, pose, framing and transparent background. Replace any small gold sun badge completely. Create ONE large intricate Surya sun engraving across the entire visible stomach and flank: circular sun center integrated into the broad ribcage/belly, with long flowing carved rays spreading across the torso toward the chest and haunch. It must look etched into the horse's own dark surface, following muscle contours and the existing paper grain, with fine recessed charcoal grooves and very subtle ash-grey edge highlights. Monochrome dark grey on black. No gold, yellow, orange, sticker, medallion, appliqué, flat colored fill, glowing ornament, raised emblem, wounds, redness or blood. Elegant shallow engraved skin-like linework, not an attached object. Keep the entire horse genuinely isolated on transparent alpha.
+
+Victory variation: Single rearing horse edit target. Keep this precise victorious pose.
+
+Running variation: Sprite sheet edit target. Preserve the exact four-column two-row layout of eight equally sized square frames. Add the same large engraved stomach sun to each running horse, consistently placed on the body and adapted to its anatomy. Every horse faces left. Preserve all eight distinct gallop poses, scale, cell placement, and margins. No layout changes, new horses, labels or grid lines.
+
+Tool: built-in imagegen, two separate edits using the existing victory pose and running sprite sheet as their respective targets.

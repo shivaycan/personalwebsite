@@ -1,0 +1,9 @@
+Use case: illustration-story
+Asset type: transparent sprite sheet for a website horse animation.
+Primary request: a beautiful illustrated horse inspired by Vincent van Gogh's swirling oil brushwork, deep cobalt and ultramarine shadows, warm ivory body and luminous gold mane. Strong elegant anatomy, expressive eye, long flowing mane and tail. No rider or tack.
+Composition: exactly eight equal cells in a strict 4-column by 2-row grid. Each cell contains the same entire horse, facing right, in consecutive distinct phases of a gallop cycle. Horse body center and scale perfectly consistent across all eight cells; every hoof, mane and tail fully inside each cell with generous transparent padding. First four phases top row left-to-right, next four bottom row left-to-right. Three-quarter side view, head slightly turned toward viewer so one eye looks outward. Frame one an elegant suspended mid-stride pose for the final header freeze. Painterly and richly detailed, clear silhouette on black, not pixel art.
+Background: genuinely transparent alpha everywhere outside the horses. No ground, dust, scenery, borders, labels, letters, grid lines, watermarks or shadows. Eight horses total, one in each cell. Landscape sheet ratio 2:1.
+
+
+Refinement prompt (built-in imagegen edit):
+Preserve all eight gallop poses, painterly ivory/cobalt/gold brushwork, and the four-column two-row grid. Remove all painted background, white haze, grey shadows, glow, ground, and stray pixels outside the horse/mane/tail shapes. Fully transparent alpha, clean isolated silhouettes for a pure black website. Consistent body scale and transparent margins. No new objects, text, borders, or labels.
